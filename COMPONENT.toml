@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-rdbms-postgresql"
+version = "0.1.0"
+category = "database"
+description = "SigmaOS RDBMS — PostgreSQL integration component"
