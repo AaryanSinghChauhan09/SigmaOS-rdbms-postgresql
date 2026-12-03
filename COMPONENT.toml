@@ -3,3 +3,9 @@ name = "SigmaOS-rdbms-postgresql"
 version = "0.1.0"
 category = "database"
 description = "SigmaOS RDBMS — PostgreSQL integration component"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-database"
+date = "2026-12-04"
+note = "Template scaffold merged into SigmaOS-database per CONSOLIDATION.toml; repo archived (reversible via unarchive)."
