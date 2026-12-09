@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-rdbms-postgresql
 - **Description:** SigmaOS RDBMS — PostgreSQL integration component
-- **Implementation:** Rust crate — 2 source file(s), ~265 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~386 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add AI-AGENT-STATUS.md (generated working/connection status + agent rules) (6 minutes ago)
+- **Last commit:** Add rdbms-postgresql integration probe (binary/pkg-config/desktop detection) (3 hours ago)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-postgresql.git
-- **Unpushed commits:** 2
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
