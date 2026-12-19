@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rdbms-postgresql-maintenance
-description: Maintain SigmaOS-rdbms-postgresql (system): SigmaOS RDBMS — PostgreSQL integration component
+description: "Maintain SigmaOS-rdbms-postgresql (system): SigmaOS RDBMS — PostgreSQL integration component"
 ---
 
 # SigmaOS-rdbms-postgresql Maintenance & Parity Skill
