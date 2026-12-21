@@ -4,7 +4,7 @@ SigmaOS RDBMS — PostgreSQL integration component
 
 ## Overview
 
-`SigmaOS-rdbms-postgresql` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-rdbms-postgresql` — PostgreSQL RDBMS integration - connection, query, and schema management. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
