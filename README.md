@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~386 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-sql`
+
+Template scaffold merged into SigmaOS-sql per CONSOLIDATION.toml; repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
