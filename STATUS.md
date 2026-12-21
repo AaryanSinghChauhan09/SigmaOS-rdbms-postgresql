@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS RDBMS — PostgreSQL integration component
+- **Description:** PostgreSQL RDBMS integration - connection, query, and schema management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rdbms-postgresql` · Version `0.1.0` · Kind `component` · Category `database`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
