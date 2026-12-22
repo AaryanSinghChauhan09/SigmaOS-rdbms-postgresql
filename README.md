@@ -1,6 +1,6 @@
 # SigmaOS-rdbms-postgresql
 
-- **Description:** SigmaOS RDBMS — PostgreSQL integration component
+- **Description:** PostgreSQL RDBMS integration - connection, query, and schema management
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~386 non-empty LOC
 - **Tests:** none detected

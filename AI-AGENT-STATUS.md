@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-rdbms-postgresql
-- **Description:** SigmaOS RDBMS — PostgreSQL integration component
+- **Description:** PostgreSQL RDBMS integration - connection, query, and schema management
 - **Implementation:** Rust — 2 source file(s), ~386 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
