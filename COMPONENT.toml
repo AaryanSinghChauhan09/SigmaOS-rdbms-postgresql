@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-rdbms-postgresql"
 version = "0.1.0"
-category = "database"
+category = "Components"
 description = "PostgreSQL RDBMS integration - connection, query, and schema management"
 language = "rust"
 license = "GPL-3.0-or-later"
