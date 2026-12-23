@@ -3,6 +3,7 @@ name = "SigmaOS-rdbms-postgresql"
 version = "0.1.0"
 category = "database"
 description = "PostgreSQL RDBMS integration - connection, query, and schema management"
+license = "GPL-3.0-or-later"
 
 [consolidation]
 status = "consolidated"
